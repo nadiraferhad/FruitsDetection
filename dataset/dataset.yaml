@@ -1,0 +1,10 @@
+path: dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: Apple
+  1: Banana
+  2: Orange
+  3: Mango

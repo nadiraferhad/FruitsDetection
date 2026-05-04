@@ -1,0 +1,80 @@
+names:
+  0: Orange
+  1: Vegetable
+  2: Grapefruit
+  3: Sunglasses
+  4: Apple
+  5: Juice
+  6: Cocktail
+  7: Lemon
+  8: Tree
+  9: Chopsticks
+  10: Seafood
+  11: Sushi
+  12: Platter
+  13: Snack
+  14: Plate
+  15: Mango
+  16: Plant
+  17: Box
+  18: Tableware
+  19: Tomato
+  20: Peach
+  21: Banana
+  22: Squash (Plant)
+  23: Cabbage
+  24: Pumpkin
+  25: Cutting board
+  26: Woman
+  27: Clothing
+  28: Bottle
+  29: Boy
+  30: Pomegranate
+  31: Glasses
+  32: Shirt
+  33: Human hair
+  34: Human arm
+  35: Tin can
+  36: Convenience store
+  37: Pineapple
+  38: Chair
+  39: Studio couch
+  40: Loveseat
+  41: Coffee table
+  42: Serving tray
+  43: Saucer
+  44: Grape
+  45: Knife
+  46: Bell pepper
+  47: Poster
+  48: Dairy Product
+  49: Picnic basket
+  50: Strawberry
+  51: Salad
+  52: Bread
+  53: Sandwich
+  54: Person
+  55: Truck
+  56: Dessert
+  57: Baked goods
+  58: Cake
+  59: Humidifier
+  60: Wine
+  61: Wine glass
+  62: Scarf
+  63: Human face
+  64: Kitchen utensil
+  65: Hat
+  66: Scissors
+  67: Candle
+  68: Bowl
+  69: Flower
+  70: Vase
+  71: Watermelon
+  72: Hot dog
+  73: Pear
+  74: Hamster
+  75: Mouse
+  76: Cucumber
+path: C:\Users\nadir\PycharmProjects\FruitsDetection\dataset_full
+val: .\images\val\

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+    <h2>📷 Image Detection</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <br>
+        <button type="submit">Detect</button>
+    </form>
+</div>
+
+{% if uploaded_image and output_image %}
+<div class="card">
+
+    <h3>Results</h3>
+
+    <div class="image-container">
+
+        <div class="image-box">
+            <h4>Input Image</h4>
+            <img src="{{ uploaded_image }}">
+        </div>
+
+        <div class="image-box">
+            <h4>Detected Output</h4>
+            <img src="{{ output_image }}">
+        </div>
+
+    </div>
+
+</div>
+{% endif %}
+
+<a href="/" class="back">⬅ Back to Home</a>
+
+<style>
+.image-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.image-box {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+</style>
+
+{% endblock %}

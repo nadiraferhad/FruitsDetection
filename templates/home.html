@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+    <h2>Select Detection Mode</h2>
+
+    <form action="/select" method="post">
+        <button type="submit" name="mode" value="image">📷 Image Detection</button>
+        <button type="submit" name="mode" value="video">🎥 Video Detection</button>
+    </form>
+</div>
+
+{% endblock %}

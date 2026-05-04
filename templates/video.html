@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+
+    <h2>🎥 Video Detection</h2>
+
+    <form action="/upload_video" method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" accept="video/*">
+        <br>
+        <button type="submit">Detect</button>
+    </form>
+
+</div>
+
+{% if stream %}
+<div class="card">
+
+    <h3>Results</h3>
+
+    <div class="video-container">
+
+        <div class="video-box">
+            <h4>Live Detection</h4>
+            <img src="{{ url_for('video_feed') }}">
+        </div>
+
+    </div>
+
+</div>
+{% endif %}
+
+<a href="/" class="back">⬅ Back to Home</a>
+
+<style>
+.video-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.video-box {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.video-box img {
+    width: 100%;
+    max-height: 500px;
+    border-radius: 8px;
+}
+</style>
+
+{% endblock %}
